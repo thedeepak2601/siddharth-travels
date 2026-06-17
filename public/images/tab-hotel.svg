@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="47" stroke="#f97316" stroke-width="3" fill="white"/>
+  <!-- Stars -->
+  <text x="30" y="22" font-size="9" fill="#f97316">★</text>
+  <text x="45" y="20" font-size="10" fill="#f97316">★</text>
+  <text x="61" y="22" font-size="9" fill="#f97316">★</text>
+  <!-- Hotel sign -->
+  <rect x="28" y="24" width="44" height="11" rx="2" fill="#f97316"/>
+  <text x="50" y="33" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="bold" fill="white">HOTEL</text>
+  <!-- Roof ledge -->
+  <rect x="24" y="35" width="52" height="5" rx="1" fill="#ea580c"/>
+  <!-- Building body -->
+  <rect x="28" y="40" width="44" height="38" rx="1" fill="#f97316"/>
+  <!-- Windows row 1 -->
+  <rect x="33" y="44" width="9" height="7" rx="1" fill="white"/>
+  <rect x="46" y="44" width="9" height="7" rx="1" fill="white"/>
+  <rect x="59" y="44" width="9" height="7" rx="1" fill="white"/>
+  <!-- Windows row 2 -->
+  <rect x="33" y="55" width="9" height="7" rx="1" fill="white"/>
+  <rect x="46" y="55" width="9" height="7" rx="1" fill="white"/>
+  <rect x="59" y="55" width="9" height="7" rx="1" fill="white"/>
+  <!-- Windows row 3 -->
+  <rect x="33" y="66" width="9" height="7" rx="1" fill="white"/>
+  <rect x="59" y="66" width="9" height="7" rx="1" fill="white"/>
+  <!-- Door -->
+  <rect x="44" y="65" width="12" height="13" rx="1" fill="#c2410c"/>
+  <!-- Ground line -->
+  <rect x="20" y="78" width="60" height="3" rx="1.5" fill="#ea580c"/>
+  <!-- Bushes -->
+  <ellipse cx="22" cy="76" rx="7" ry="6" fill="#ea580c"/>
+  <ellipse cx="78" cy="76" rx="7" ry="6" fill="#ea580c"/>
+</svg>
